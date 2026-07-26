@@ -1,3 +1,5 @@
 void main(){
-  print("hello");
+
+  var city=["a","b"];
+  print(city);
 }
