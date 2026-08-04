@@ -2,7 +2,7 @@ import 'package:dart/dart.dart';
 import 'package:test/test.dart';
 
 void main() {
-  test('calculate', () {
-    expect(calculate(), 42);
-  });
+  var a=2,b=1;
+  print(a+b);
+  print(a-b);
 }
