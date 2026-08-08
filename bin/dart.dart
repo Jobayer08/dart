@@ -1,5 +1,5 @@
 void main() {
-  var a=2,b=1;
-  print(a+b);
-  print(a-b);
+  var a=2;
+  print(a++);
+  print(a);
 }
