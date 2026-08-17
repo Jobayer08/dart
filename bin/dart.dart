@@ -1,5 +1,6 @@
 void main() {
-  var a=2;
-  print(a++);
+  var a=["A","B","C"];
+  print(a);
+  a.add("D");
   print(a);
 }
