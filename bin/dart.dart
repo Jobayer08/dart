@@ -1,6 +1,4 @@
 void main() {
-  var a=["A","B","C"];
-  print(a);
-  a.add("D");
+  var a=<String>{"A","B","A","C"};
   print(a);
 }
