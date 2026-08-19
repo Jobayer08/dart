@@ -1,6 +1,8 @@
 void main() {
-  for(var i =0;i<50;i++)
+  var i=1;
+  while(i<50)
     {
-      print("jobayer");
+      print(i);
+      i=i+1;
     }
 }
