@@ -1,4 +1,6 @@
 void main() {
-  var a={"A":1,"B":2,"C":3};
-  print(a);
+  for(var i =0;i<50;i++)
+    {
+      print("jobayer");
+    }
 }
