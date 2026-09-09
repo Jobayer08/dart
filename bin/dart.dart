@@ -1,8 +1,10 @@
+add(){
+  var a=1;
+  var b=2;
+  print(a+b);
+}
+
+
 void main() {
-  var i=1;
-  while(i<50)
-    {
-      print(i);
-      i=i+1;
-    }
+  add();
 }
